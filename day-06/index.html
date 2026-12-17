@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="Challenge, Research">
+    <title>Day 6 Challenge</title>
+
+    <style>
+        .block {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        fieldset {
+            margin-bottom: 10px;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: medium;
+        }
+
+        #submit {
+            background-color: aqua;
+            color: black;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            box-shadow: 2px 3px 5px gray;
+            cursor: pointer;
+        }
+
+        button {
+            color: black;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+
+<body>
+    <main>
+
+        <h1>Student Registration Form</h1>
+        <h4> This form is to accomdate learners for the challenge </h4>
+
+        <form action="#" method="post">
+            <!--First Name-->
+            <fieldset>
+                <legend> Student Details </legend>
+
+                <label class="block" for="first-name">First Name </label>
+
+                <input type="text" id="first-name" name="first-name" placeholder="First Name" required>
+
+                <!-- Middle Name -->
+                <label for="middle-name"> Middle Name </label>
+                <input type="text" id="middle-name" name="middle-name" placeholder="Middle Name" required>
+
+                <label for="last-name"> Last Name </label>
+                <input type="text" id="last-name" name="last-name" placeholder="Last Name" required>
+
+                <!-- Email-->
+                <label class="block" for="email"> Email address </label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+
+                <!-- Password -->
+                <label class="block" for="password"> Password </label>
+                <input type="password" id="password" name="password" placeholder="******" required>
+
+                <!--Date of Birth-->
+                <label class="block" for="dob"> Date of Birth </label>
+                <input type="date" id="dob" name="date-of-birth" required>
+
+            </fieldset>
+
+            <fieldset>
+
+                <!-- Gender -->
+                <legend> Gender </legend>
+
+                <label> <input type="radio" name="gender" value="male" required> male </label>
+
+                <label> <input type="radio" name="gender" value="female"> female </label>
+
+            </fieldset>
+
+            <fieldset>
+                <legend> Course Application </legend>
+
+                <!-- Course Selection Dropdown -->
+
+                <label class="block" for="course"> Select Your Course </label>
+
+                <select id="course" name="course" required>
+
+                    <option value=""> choose a course </option>
+                    <option value="html"> HTML </option>
+                    <option value="python"> python </option>
+                    <option value="css"> CSS </option>
+                    <option value="javascript"> javascript </option>
+
+
+                </select>
+
+                <!-- Course Application Checklist -->
+
+                <label>
+                    <input type="checkbox" name="select your course" value="html"> HTML </label>
+
+                <label> <input type="checkbox" name="select your course" value="javascript"> Javascript
+                </label>
+
+
+                <label> <input type="checkbox" name="select your course" value="python"> Python </label>
+
+
+            </fieldset>
+
+
+
+
+            <label class="block" for="message"> Enter Message </label>
+            <textarea class="block" id="message" name="message" rows="5" cols="30"> enter message </textarea>
+
+
+
+            <button id="submit" type="submit"> Register </button>
+            <button type="reset"> <i> Reset </i> </button>
+
+        </form>
+
+    </main>
+
+</body>
+
+</html>

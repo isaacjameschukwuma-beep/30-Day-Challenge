@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenge Day 5-Timetable</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: medium;
+        }
+
+        #BREAK,.Double-Period, tfoot td  {
+            text-align: center;
+            vertical-align: middle;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <main>
+
+        <section id="Timetable">
+
+            <table border="1">
+
+                <caption> JSS 1B Weekly Class Timetable</caption>
+
+                <thead>
+
+                    <tr>
+
+                        <th scope="col"> Time </th>
+                        <th scope="col"> Monday</th>
+                        <th scope="col"> Tuesday</th>
+                        <th scope="col"> Wednesday</th>
+                        <th scope="col"> Thursday</th>
+                        <th scope="col"> Friday</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <th scope="row">8:00 - 9:40</th>
+                        <td>Mathematics</td>
+                        <td>English</td>
+                        <td>Basic Science</td>
+                        <td>Computer Studies</td>
+                        <td>Social Science</td>
+
+                    </tr>
+
+                    <tr>
+                        <th scope="row">9:40 - 10:40</th>
+                        <td>Basic Science</td>
+                        <td>English</td>
+                        <td>Physical and Health Education</td>
+                        <td>Computer Studies</td>
+                        <td>Mathematics</td>
+
+                    </tr>
+
+                    <tr>
+                        <th scope="row">10:40 - 11:40 </th>
+                        <td>Social Science</td>
+                        <td>English</td>
+                        <td>Computer Studies</td>
+                        <td>Basic Science</td>
+                        <td>Mathematics</td>
+
+                    </tr>
+
+                           <tr>
+
+                            <td colspan="6" id="BREAK"> BREAK </td>
+
+                        </tr>
+
+                    <tr>
+
+                        <th scope="row">11:40 - 12:40</th>
+                        <td>English</td>
+                        <td>Mathematics</td>
+                        <td>Social Science</td>
+                        <td>Basic Science</td>
+                        <td>Computer Studies</td>
+
+                    </tr>
+
+                    <tr> 
+
+                        <th scope="row"> 12:40 - 1:40</th>
+                        <td colspan="2" class="Double-Period">English</td>
+                        <td>Mathematics</td> 
+                        <td rowspan="2" class="Double-Period">Social Science</td>
+                        <td>Basic Science</td>
+                        
+                    </tr>
+
+                    <tr>
+                    
+                    <th scope="row"> 1:40 - 2:40</th>
+                    <td>English</td>
+                    <td>Physics</td>
+                    <td>Chemistry</td>
+                    <td>Basic Science</td>
+
+                    </tr>
+                    
+                </tbody>
+
+                <tfoot> 
+                    
+                    <tr> 
+                    <td colspan="6">iZIK Concepts</td>
+                    </tr>
+
+                </tfoot>
+
+            </table>
+
+
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
